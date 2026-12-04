@@ -16,7 +16,7 @@ Filter reskin & text to speech for notable drops.
 - Put the sound files (from either the english or japanese folders)
  in your filter folder "Documents > My Games > Path of Exile 2"
 
- <img width="1453" height="592" alt="PathOfExileSteam_9J3y6PYiJ1" src="https://github.com/user-attachments/assets/a585077f-e96e-49e0-8453-fb85b69c9bdb" />
+ <img width="1453" height="592" alt="image" src="https://github.com/user-attachments/assets/1787a96e-2bdd-4765-8b6f-dfa51d9931f8" />
 
 **STEP 2:**
 
@@ -46,7 +46,7 @@ All base types (armour, weapons etc..) are showing by default.
 You can hide bases you're not interested in seeing, through filterblade settings.
 <img width="1453" height="361" alt="chrome_DHVy5Thx72" src="https://github.com/user-attachments/assets/689297e7-9363-4923-a735-4707e87d844f" />
 
-*Filter will auto update from the module whenever you load your filter in filterblade. Any changes made will not alter what you have personally changed for your filter.
+*Filter auto updates from the module whenever you load your filter and export/save it in filterblade. Any changes I make will not alter what you have personally changed for your filter.
 
 **You can remove the module to revert your filter back to normal at any time.
 
