@@ -16,7 +16,7 @@ Filter reskin & text to speech for notable drops.
 - Put the drizz_sounds folder (from either the English or Japanese TTS folders)
  in your filter folder "Documents > My Games > Path of Exile 2"
 
- <img width="1453" height="592" alt="image" src="https://github.com/user-attachments/assets/1787a96e-2bdd-4765-8b6f-dfa51d9931f8" />
+<img width="1453" height="592" alt="729080358-1787a96e-2bdd-4765-8b6f-dfa51d9931f8" src="https://github.com/user-attachments/assets/f80d53cb-dbf1-45b8-a481-c54d539e18af" />
 
 **STEP 2:**
 
